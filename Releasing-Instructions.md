@@ -16,6 +16,8 @@ Follow the instructions at https://help.github.com/en/github/administering-a-rep
 
 ### Releasing on Conda
 
+Submit a PR to https://github.com/conda-forge/fiscalyear-feedstock
+
 ### Releasing on Spack
 
-Follow the instructions at https://spack.readthedocs.io/en/latest/contribution_guide.html
+Submit a PR to https://github.com/spack/spack
