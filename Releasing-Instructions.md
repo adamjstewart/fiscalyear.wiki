@@ -1,0 +1,21 @@
+Below are a list of instructions for creating a new release of `fiscalyear`. Fiscalyear uses [semantic versioning](https://semver.org/) for its version numbering.
+
+### Updating the Code
+
+1. Make sure `flake8` and `pytest` pass, and we have 100% coverage
+2. Change the `__version__` in `fiscalyear.py`
+3. Update list of tested Python versions in `.travis.yml`
+4. Update list of supported Python versions in `setup.py`
+5. Update the download url in `setup.py`
+
+### Releasing on GitHub
+
+Follow the instructions at https://help.github.com/en/github/administering-a-repository/creating-releases
+
+### Releasing on PyPI
+
+### Releasing on Conda
+
+### Releasing on Spack
+
+Follow the instructions at https://spack.readthedocs.io/en/latest/contribution_guide.html
