@@ -2,9 +2,9 @@ Below are a list of instructions for creating a new release of `fiscalyear`. Fis
 
 ### Updating the Code
 
-1. Make sure `flake8` and `pytest` pass, and we have 100% coverage
+1. Make sure all tests pass, and we have 100% coverage
 2. Change the `__version__` in `fiscalyear.py`
-3. Update list of tested Python versions in `.travis.yml`
+3. Update list of tested Python versions in `.github/workflows/pytest.yaml`
 4. Update list of supported Python versions in `setup.py`
 5. Update the download url in `setup.py`
 
