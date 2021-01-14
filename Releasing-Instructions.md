@@ -6,7 +6,6 @@ Below are a list of instructions for creating a new release of `fiscalyear`. Fis
 2. Change the `__version__` in `fiscalyear.py`
 3. Update list of tested Python versions in `.github/workflows/pytest.yaml`
 4. Update list of supported Python versions in `setup.py`
-5. Update the download url in `setup.py`
 
 ### Releasing on GitHub
 
