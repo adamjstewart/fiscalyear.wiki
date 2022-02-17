@@ -15,12 +15,6 @@ Follow the instructions at https://help.github.com/en/github/administering-a-rep
 
 Follow the instructions at https://packaging.python.org/tutorials/packaging-projects/
 
-1. `python setup.py sdist` to build .tar.gz
-2. `python3 setup.py bdist_wheel` to build wheel for Python 3
-3. `python2 setup.py bdist_wheel` to build wheel for Python 2
-4. Check `fiscalyear.egg-info/SOURCES.txt` and make sure all important files are included
-5. `twine upload dist/*`
-
 ### Releasing on Conda
 
 Submit a PR to https://github.com/conda-forge/fiscalyear-feedstock
